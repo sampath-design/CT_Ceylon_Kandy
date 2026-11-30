@@ -3,14 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CT Ceylon | Authentic Sri Lankan Artisan Crafts & Heritage</title>
+  <title>CT Ceylon | Authentic Sri Lankan Artisan Crafts &amp; Heritage</title>
+
+  <!-- International SEO & Metadata -->
+  <meta name="description" content="Explore authentic handmade Sri Lankan elephant ceramic mugs, traditional crafts, and cultural heritage artifacts by CT Ceylon, supported by Sampath Bandara Digital Donation Foundation (SBDDF). Worldwide shipping available." />
+  <meta name="keywords" content="CT Ceylon, Sri Lankan ceramic mugs, elephant mug Sri Lanka, Kandyan heritage crafts, SBDDF, handmade pottery Sri Lanka, worldwide shipping" />
+  <meta name="author" content="CT Ceylon - Sampath Bandara Digital Donation Foundation (SBDDF)" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="CT Ceylon | Authentic Sri Lankan Artisan Crafts &amp; Heritage" />
+  <meta property="og:description" content="Exquisite Kandyan craftsmanship and handmade Sri Lankan ceramic creations for global art lovers." />
+  <meta property="og:site_name" content="CT Ceylon" />
+
+  <!-- Structured Data (JSON-LD) for International Search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "CT Ceylon",
+    "description": "Authentic Sri Lankan artisan crafts and cultural heritage platform supported by Sampath Bandara Digital Donation Foundation (SBDDF).",
+    "telephone": "+94769740800",
+    "email": "sarangaweerasekara60@gmail.com",
+    "currenciesAccepted": "LKR, USD, EUR, GBP",
+    "areaServed": "Worldwide",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Sampath Bandara Digital Donation Foundation (SBDDF)"
+    }
+  }
+  </script>
 
   <!-- Google Fonts: Cinzel & Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
   <!-- FontAwesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 
   <style>
     :root {
@@ -29,10 +60,14 @@
       --shadow-lg: 0 16px 36px rgba(139, 30, 30, 0.12);
     }
 
-    * {
+    *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -40,6 +75,7 @@
       background-color: var(--bg-main);
       color: var(--text-dark);
       line-height: 1.6;
+      overflow-x: hidden;
     }
 
     /* Top Announcement Bar */
@@ -50,6 +86,8 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
       font-size: 0.85rem;
       border-bottom: 2px solid var(--kandy-gold);
     }
@@ -58,6 +96,30 @@
       color: var(--kandy-gold-light);
       text-decoration: none;
       font-weight: 600;
+    }
+
+    .top-bar-controls {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .currency-select {
+      background: rgba(255, 255, 255, 0.16);
+      color: #FFFFFF;
+      border: 1px solid var(--kandy-gold-light);
+      border-radius: 5px;
+      padding: 3px 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .currency-select option {
+      background: #1E1E24;
+      color: #FFFFFF;
     }
 
     /* Header & Navigation */
@@ -73,10 +135,11 @@
     .nav-container {
       max-width: 1280px;
       margin: 0 auto;
-      padding: 16px 24px;
+      padding: 14px 24px;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 14px;
     }
 
     .logo-box {
@@ -99,35 +162,37 @@
       font-family: 'Cinzel', serif;
       font-weight: 800;
       font-size: 1.2rem;
+      flex-shrink: 0;
     }
 
     .logo-text h1 {
       font-family: 'Cinzel', serif;
-      font-size: 1.5rem;
+      font-size: 1.45rem;
       color: var(--royal-red);
       letter-spacing: 1px;
       line-height: 1.1;
     }
 
     .logo-text span {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       color: var(--kandy-gold-dark);
-      letter-spacing: 2px;
+      letter-spacing: 1.8px;
       text-transform: uppercase;
       font-weight: 700;
     }
 
     .nav-links {
       display: flex;
-      gap: 18px;
+      gap: 16px;
       align-items: center;
+      flex-wrap: wrap;
     }
 
     .nav-links a {
       text-decoration: none;
       color: var(--text-dark);
       font-weight: 500;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       transition: color 0.2s;
     }
 
@@ -135,17 +200,46 @@
       color: var(--royal-red);
     }
 
+    .btn-bag {
+      background: var(--kandy-gold-light);
+      color: var(--royal-red);
+      border: 1px solid var(--kandy-gold);
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+    }
+
+    .btn-bag:hover {
+      background: var(--kandy-gold);
+      color: #FFFFFF;
+    }
+
+    .bag-count {
+      background: var(--royal-red);
+      color: #FFFFFF;
+      font-size: 0.72rem;
+      padding: 1px 6px;
+      border-radius: 999px;
+    }
+
     .btn-editor-access {
       background: var(--royal-red);
       color: #FFF;
       border: 1px solid var(--kandy-gold);
-      padding: 8px 16px;
+      padding: 8px 14px;
       border-radius: 6px;
       font-weight: 600;
+      font-size: 0.85rem;
       cursor: pointer;
-      display: flex;
+      display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       transition: all 0.3s;
     }
 
@@ -173,7 +267,7 @@
 
     .hero-slide {
       position: absolute;
-      top: 0; left: 0; right: 0; bottom: 0;
+      inset: 0;
       opacity: 0;
       transition: opacity 0.8s ease-in-out;
       display: flex;
@@ -188,7 +282,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      opacity: 0.7;
+      opacity: 0.72;
     }
 
     .hero-overlay {
@@ -196,21 +290,21 @@
       bottom: 0;
       left: 0;
       right: 0;
-      padding: 40px;
-      background: linear-gradient(0deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0) 100%);
+      padding: 36px 40px;
+      background: linear-gradient(0deg, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0) 100%);
       color: #FFF;
     }
 
     .hero-overlay h2 {
       font-family: 'Cinzel', serif;
-      font-size: 2.2rem;
+      font-size: clamp(1.4rem, 3vw, 2.2rem);
       color: var(--kandy-gold-light);
       margin-bottom: 8px;
     }
 
     .hero-overlay p {
-      font-size: 1.1rem;
-      max-width: 600px;
+      font-size: 1rem;
+      max-width: 640px;
     }
 
     .slider-dots {
@@ -237,10 +331,58 @@
       border-radius: 6px;
     }
 
+    /* International Trust Strip */
+    .global-strip {
+      max-width: 1280px;
+      margin: 28px auto 0;
+      padding: 0 24px;
+    }
+
+    .global-strip-grid {
+      background: #FFFFFF;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 18px 22px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .global-pill {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .global-pill i {
+      width: 38px;
+      height: 38px;
+      border-radius: 8px;
+      background: var(--kandy-gold-light);
+      color: var(--royal-red);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .global-pill strong {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--text-dark);
+    }
+
+    .global-pill span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
     /* Vision & Mission Section */
     .vision-mission-section {
       max-width: 1280px;
-      margin: 40px auto;
+      margin: 44px auto;
       padding: 0 24px;
     }
 
@@ -276,6 +418,10 @@
       .vm-grid {
         grid-template-columns: 1fr;
       }
+      .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
     }
 
     .vm-card {
@@ -306,7 +452,7 @@
     /* Main Sections */
     .main-section {
       max-width: 1280px;
-      margin: 40px auto;
+      margin: 44px auto;
       padding: 0 24px;
     }
 
@@ -491,33 +637,56 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 8px;
       margin-top: auto;
       padding-top: 12px;
       border-top: 1px dashed var(--border-color);
     }
 
     .card-price {
-      font-size: 1.2rem;
+      font-size: 1.15rem;
       font-weight: 700;
       color: var(--royal-red);
+    }
+
+    .btn-group-card {
+      display: flex;
+      gap: 6px;
     }
 
     .btn-order {
       background: var(--royal-red);
       color: #FFF;
       border: none;
-      padding: 8px 16px;
+      padding: 8px 12px;
       border-radius: 4px;
       font-weight: 600;
+      font-size: 0.82rem;
       cursor: pointer;
-      display: flex;
+      display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
       transition: background 0.2s;
     }
 
     .btn-order:hover {
       background: var(--royal-red-hover);
+    }
+
+    .btn-add-bag {
+      background: var(--kandy-gold-light);
+      color: var(--royal-red);
+      border: 1px solid var(--kandy-gold);
+      padding: 8px 10px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .btn-add-bag:hover {
+      background: var(--kandy-gold);
+      color: #FFF;
     }
 
     .btn-yt-link {
@@ -568,11 +737,11 @@
       font-size: 0.8rem;
     }
 
-    /* Modal Styling */
+    /* Modal & Bag Drawer Styling */
     .modal {
       display: none;
       position: fixed;
-      top: 0; left: 0; right: 0; bottom: 0;
+      inset: 0;
       background: rgba(0,0,0,0.6);
       z-index: 1000;
       align-items: center;
@@ -588,7 +757,7 @@
       background: #FFF;
       border-radius: 8px;
       width: 100%;
-      max-width: 500px;
+      max-width: 520px;
       padding: 24px;
       box-shadow: var(--shadow-lg);
       position: relative;
@@ -614,10 +783,12 @@
       font-size: 1.5rem;
       cursor: pointer;
       color: var(--text-muted);
+      background: none;
+      border: none;
     }
 
     .form-group {
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .form-group label {
@@ -663,6 +834,29 @@
       border-radius: 4px;
       font-weight: 700;
       cursor: pointer;
+      margin-top: 6px;
+    }
+
+    .btn-secondary-action {
+      width: 100%;
+      background: #FFF;
+      color: var(--text-dark);
+      border: 1px solid var(--border-color);
+      padding: 10px;
+      border-radius: 4px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+
+    .bag-item-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border-color);
+      font-size: 0.9rem;
     }
 
     /* Footer */
@@ -751,8 +945,19 @@
 
   <!-- Kandyan Top Announcement Bar -->
   <div class="kandy-top-bar">
-    <div><i class="fa-solid fa-gem"></i> Authentic Sri Lankan Handcrafted Heritage & Ceramics</div>
-    <div>Hotline / WhatsApp: <a href="https://wa.me/94769740800" target="_blank">+94 76 974 0800</a></div>
+    <div><i class="fa-solid fa-gem"></i> Authentic Sri Lankan Handcrafted Heritage &amp; Ceramics • Worldwide Shipping</div>
+    <div class="top-bar-controls">
+      <span>
+        Currency:
+        <select id="currencySelect" class="currency-select" onchange="changeCurrency(this.value)">
+          <option value="LKR" selected>LKR (Rs)</option>
+          <option value="USD">USD ($)</option>
+          <option value="EUR">EUR (€)</option>
+          <option value="GBP">GBP (£)</option>
+        </select>
+      </span>
+      <span>Hotline / WhatsApp: <a href="https://wa.me/94769740800" target="_blank" rel="noopener">+94 76 974 0800</a></span>
+    </div>
   </div>
 
   <!-- Header & Navigation -->
@@ -767,10 +972,13 @@
       </a>
       <div class="nav-links">
         <a href="#hero">Home</a>
-        <a href="#vision-mission">Vision & Mission</a>
+        <a href="#vision-mission">Vision &amp; Mission</a>
         <a href="#shop">Products</a>
         <a href="#videos-section">YouTube Videos</a>
         <a href="#events-section">Events</a>
+        <button class="btn-bag" onclick="openBagModal()">
+          <i class="fa-solid fa-bag-shopping"></i> Bag <span class="bag-count" id="bagCount">0</span>
+        </button>
         <button class="btn-editor-access" onclick="openLoginModal()">
           <i class="fa-solid fa-lock"></i> Editor Mode
         </button>
@@ -811,10 +1019,44 @@
     </div>
   </section>
 
+  <!-- Global Standards Strip -->
+  <section class="global-strip">
+    <div class="global-strip-grid">
+      <div class="global-pill">
+        <i class="fa-solid fa-earth-americas"></i>
+        <div>
+          <strong>International Shipping</strong>
+          <span>Dispatched globally with protective packing</span>
+        </div>
+      </div>
+      <div class="global-pill">
+        <i class="fa-solid fa-coins"></i>
+        <div>
+          <strong>Multi-Currency View</strong>
+          <span>Prices in LKR, USD, EUR &amp; GBP</span>
+        </div>
+      </div>
+      <div class="global-pill">
+        <i class="fa-solid fa-award"></i>
+        <div>
+          <strong>100% Sri Lankan Craft</strong>
+          <span>Authentic handmade ceramic &amp; heritage art</span>
+        </div>
+      </div>
+      <div class="global-pill">
+        <i class="fa-solid fa-hands-holding-heart"></i>
+        <div>
+          <strong>SBDDF Supported</strong>
+          <span>Sampath Bandara Digital Donation Foundation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Vision & Mission Section -->
   <section class="vision-mission-section" id="vision-mission">
     <div class="section-title">
-      <h2>Our Vision & Mission</h2>
+      <h2>Our Vision &amp; Mission</h2>
     </div>
     <div class="vm-grid">
       <div class="vm-card">
@@ -882,7 +1124,7 @@
   <!-- Events Section -->
   <section class="main-section" id="events-section">
     <div class="section-title">
-      <h2>Cultural Events & Exhibitions</h2>
+      <h2>Cultural Events &amp; Exhibitions</h2>
       <p style="text-align: center; color: var(--text-muted); margin-top: 4px;">Explore our special exhibitions and cultural gatherings.</p>
     </div>
     <div class="content-grid" id="eventGrid">
@@ -900,17 +1142,17 @@
       <div class="footer-col">
         <h4>Quick Links</h4>
         <p><a href="#hero" style="color: #94A3B8; text-decoration: none;">Home</a></p>
-        <p><a href="#vision-mission" style="color: #94A3B8; text-decoration: none;">Vision & Mission</a></p>
+        <p><a href="#vision-mission" style="color: #94A3B8; text-decoration: none;">Vision &amp; Mission</a></p>
         <p><a href="#shop" style="color: #94A3B8; text-decoration: none;">Our Products</a></p>
         <p><a href="#videos-section" style="color: #94A3B8; text-decoration: none;">YouTube Videos</a></p>
         <p><a href="#events-section" style="color: #94A3B8; text-decoration: none;">Events</a></p>
       </div>
       <div class="footer-col">
-        <h4>Contact Us & Social Media</h4>
+        <h4>Contact Us &amp; Social Media</h4>
         <ul class="contact-list">
           <li><i class="fa-solid fa-phone"></i> +94 76 974 0800</li>
           <li><i class="fa-solid fa-envelope"></i> sarangaweerasekara60@gmail.com</li>
-          <li><i class="fa-solid fa-location-dot"></i> Sri Lanka</li>
+          <li><i class="fa-solid fa-location-dot"></i> Sri Lanka (Worldwide Shipping)</li>
         </ul>
         <div class="social-links" id="socialLinksContainer">
           <!-- Dynamic Social Links -->
@@ -922,12 +1164,37 @@
     </div>
   </footer>
 
+  <!-- International Order Bag Modal -->
+  <div class="modal" id="bagModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>International Order Bag</h3>
+        <button class="close-btn" onclick="closeModal('bagModal')">&times;</button>
+      </div>
+      <div id="bagItemsList"></div>
+      <div style="margin-top: 14px; font-weight: 700; display: flex; justify-content: space-between;">
+        <span>Total:</span>
+        <span id="bagTotalText" style="color: var(--royal-red);">Rs 0</span>
+      </div>
+      <div class="form-group" style="margin-top: 14px;">
+        <label>Shipping Country / Delivery Notes</label>
+        <input type="text" id="bagShippingNote" placeholder="e.g., United Kingdom, London - Worldwide air shipping" />
+      </div>
+      <button type="button" class="btn-submit" onclick="sendBagViaWhatsApp()">
+        <i class="fa-brands fa-whatsapp"></i> Send Order via WhatsApp (+94 76 974 0800)
+      </button>
+      <button type="button" class="btn-secondary-action" onclick="copyBagSummary()">
+        <i class="fa-regular fa-copy"></i> Copy Order Details for Email
+      </button>
+    </div>
+  </div>
+
   <!-- Login Modal -->
   <div class="modal" id="loginModal">
     <div class="modal-content">
       <div class="modal-header">
         <h3>Editor Access Login</h3>
-        <span class="close-btn" onclick="closeModal('loginModal')">&times;</span>
+        <button class="close-btn" onclick="closeModal('loginModal')">&times;</button>
       </div>
       <form onsubmit="handleLogin(event)">
         <div class="form-group">
@@ -944,7 +1211,7 @@
     <div class="modal-content">
       <div class="modal-header">
         <h3 id="productModalTitle">Add Product</h3>
-        <span class="close-btn" onclick="closeModal('productModal')">&times;</span>
+        <button class="close-btn" onclick="closeModal('productModal')">&times;</button>
       </div>
       <form onsubmit="saveProduct(event)">
         <input type="hidden" id="editProductId" />
@@ -977,12 +1244,29 @@
     </div>
   </div>
 
+  <!-- Category Modal -->
+  <div class="modal" id="categoryModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Add New Category</h3>
+        <button class="close-btn" onclick="closeModal('categoryModal')">&times;</button>
+      </div>
+      <form onsubmit="saveCategory(event)">
+        <div class="form-group">
+          <label>Category Name</label>
+          <input type="text" id="newCategoryName" placeholder="e.g., Royal Brassware" required />
+        </div>
+        <button type="submit" class="btn-submit">Save Category</button>
+      </form>
+    </div>
+  </div>
+
   <!-- YouTube Video Modal -->
   <div class="modal" id="videoModal">
     <div class="modal-content">
       <div class="modal-header">
         <h3 id="videoModalTitle">Add YouTube Video</h3>
-        <span class="close-btn" onclick="closeModal('videoModal')">&times;</span>
+        <button class="close-btn" onclick="closeModal('videoModal')">&times;</button>
       </div>
       <form onsubmit="saveVideo(event)">
         <input type="hidden" id="editVideoId" />
@@ -1008,7 +1292,7 @@
     <div class="modal-content">
       <div class="modal-header">
         <h3 id="eventModalTitle">Add Event</h3>
-        <span class="close-btn" onclick="closeModal('eventModal')">&times;</span>
+        <button class="close-btn" onclick="closeModal('eventModal')">&times;</button>
       </div>
       <form onsubmit="saveEvent(event)">
         <input type="hidden" id="editEventId" />
@@ -1038,7 +1322,7 @@
     <div class="modal-content">
       <div class="modal-header">
         <h3>Manage Social Media Links</h3>
-        <span class="close-btn" onclick="closeModal('socialModal')">&times;</span>
+        <button class="close-btn" onclick="closeModal('socialModal')">&times;</button>
       </div>
       <form onsubmit="saveSocialLinks(event)">
         <div class="form-group">
@@ -1061,7 +1345,7 @@
   <!-- JavaScript Logic -->
   <script>
     const defaultCategories = ["All", "Handmade Ceramic", "Traditional Craft", "Jewelry Box", "Special Edition"];
-    
+
     const defaultProducts = [
       { id: 1, title: "Elephant Mug", category: "Handmade Ceramic", price: 1200, image: "Image/H1.jpg", description: "Handmade Sri Lankan ceramic mug with carved elephant motif." },
       { id: 2, title: "CT Elephant Face Mug", category: "Traditional Craft", price: 1150, image: "Image/CT_Elephant_Face_Mug.jpg", description: "Traditional crafted pottery vessel with intricate lid." },
@@ -1076,10 +1360,24 @@
       { id: 201, title: "Annual Cultural Heritage Exhibition", url: "Image/H2.jpg", description: "Showcasing traditional Kandyan arts and royal heritage artifacts." }
     ];
 
-    let defaultSocial = {
+    const defaultSocial = {
       facebook: "https://facebook.com",
       youtube: "https://youtube.com",
       instagram: "https://instagram.com"
+    };
+
+    const CURRENCY_RATE_FROM_LKR = {
+      LKR: 1,
+      USD: 1 / 300,
+      EUR: 0.92 / 300,
+      GBP: 0.79 / 300
+    };
+
+    const CURRENCY_SYMBOL = {
+      LKR: "Rs ",
+      USD: "$",
+      EUR: "€",
+      GBP: "£"
     };
 
     let categories = JSON.parse(localStorage.getItem('ct_categories')) || defaultCategories;
@@ -1089,6 +1387,8 @@
     let socialLinks = JSON.parse(localStorage.getItem('ct_social')) || defaultSocial;
     let isAdmin = localStorage.getItem('ct_admin') === 'true';
     let activeCategory = "All";
+    let currentCurrency = "LKR";
+    let bagItems = [];
 
     document.addEventListener('DOMContentLoaded', () => {
       renderCategories();
@@ -1098,7 +1398,25 @@
       renderSocialLinks();
       checkAdminStatus();
       initSlider();
+      updateBagBadge();
     });
+
+    function formatPriceFromLkr(lkrAmount) {
+      const num = Number(lkrAmount) || 0;
+      if (currentCurrency === "LKR") {
+        return `Rs ${num.toLocaleString()}`;
+      }
+      const converted = num * CURRENCY_RATE_FROM_LKR[currentCurrency];
+      return `${CURRENCY_SYMBOL[currentCurrency]}${converted.toFixed(2)}`;
+    }
+
+    function changeCurrency(curr) {
+      currentCurrency = curr;
+      renderProducts();
+      if (document.getElementById('bagModal').classList.contains('active')) {
+        renderBagModal();
+      }
+    }
 
     // Slider Logic
     let currentSlide = 0;
@@ -1113,12 +1431,8 @@
       currentSlide = index;
       const slides = document.querySelectorAll('.hero-slide');
       const dots = document.querySelectorAll('.dot');
-      slides.forEach((slide, i) => {
-        slide.classList.toggle('active', i === index);
-      });
-      dots.forEach((dot, i) => {
-        dot.classList.toggle('active', i === index);
-      });
+      slides.forEach((slide, i) => slide.classList.toggle('active', i === index));
+      dots.forEach((dot, i) => dot.classList.toggle('active', i === index));
     }
 
     // YouTube Helpers
@@ -1129,214 +1443,443 @@
         videoId = url.split('youtu.be/')[1]?.split('?')[0];
       } else if (url.includes('watch?v=')) {
         videoId = url.split('watch?v=')[1]?.split('&')[0];
-      } else if (url.includes('/embed/')) {
-        return url;
+      } else if (url.includes('embed/')) {
+        videoId = url.split('embed/')[1]?.split('?')[0];
       }
-      return videoId ? `https://www.youtube.com/embed/${videoId}` : url;
+      return videoId ? `https://www.youtube.com/embed/${videoId}` : '';
     }
 
-    function getYouTubeWatchUrl(url) {
-      if (!url) return '#';
-      if (url.includes('embed/')) {
-        let id = url.split('embed/')[1]?.split('?')[0];
-        return `https://www.youtube.com/watch?v=${id}`;
-      }
-      return url;
-    }
-
-    // File Preview Helpers
-    function previewImageFile(e) {
-      const file = e.target.files[0];
-      if (file) {
-        const reader = new FileReader();
-        reader.onload = function(event) {
-          document.getElementById('prodImageData').value = event.target.result;
-          document.getElementById('imagePreviewContainer').innerHTML = `<img src="${event.target.result}" alt="Preview" />`;
-        };
-        reader.readAsDataURL(file);
-      }
-    }
-
-    function previewEventImage(e) {
-      const file = e.target.files[0];
-      if (file) {
-        const reader = new FileReader();
-        reader.onload = function(event) {
-          document.getElementById('eventImageData').value = event.target.result;
-          document.getElementById('eventImagePreview').innerHTML = `<img src="${event.target.result}" alt="Preview" />`;
-        };
-        reader.readAsDataURL(file);
-      }
-    }
-
-    // Render Categories
+    // Categories
     function renderCategories() {
-      const container = document.getElementById('categoryFilters');
-      const select = document.getElementById('prodCategory');
-      container.innerHTML = '';
-      select.innerHTML = '';
+      const filterBox = document.getElementById('categoryFilters');
+      const prodSelect = document.getElementById('prodCategory');
 
-      categories.forEach(cat => {
-        const btn = document.createElement('button');
-        btn.className = `cat-btn ${cat === activeCategory ? 'active' : ''}`;
-        btn.innerText = cat;
-        btn.onclick = () => {
-          activeCategory = cat;
-          renderCategories();
-          renderProducts();
-        };
-        container.appendChild(btn);
+      filterBox.innerHTML = categories
+        .map(cat => `<button class="cat-btn ${cat === activeCategory ? 'active' : ''}" onclick="selectCategory('${escapeAttr(cat)}')">${escapeHtml(cat)}</button>`)
+        .join('');
 
-        if(cat !== 'All') {
-          const opt = document.createElement('option');
-          opt.value = cat;
-          opt.innerText = cat;
-          select.appendChild(opt);
-        }
-      });
+      const selectableCats = categories.filter(c => c !== "All");
+      prodSelect.innerHTML = selectableCats
+        .map(cat => `<option value="${escapeAttr(cat)}">${escapeHtml(cat)}</option>`)
+        .join('');
     }
 
-    // Render Products
-    function renderProducts() {
-      const grid = document.getElementById('productGrid');
-      const search = document.getElementById('searchInput').value.toLowerCase();
-      grid.innerHTML = '';
-
-      const filtered = products.filter(p => {
-        const matchesCat = activeCategory === 'All' || p.category === activeCategory;
-        const matchesSearch = p.title.toLowerCase().includes(search) || p.description.toLowerCase().includes(search);
-        return matchesCat && matchesSearch;
-      });
-
-      filtered.forEach(p => {
-        const card = document.createElement('div');
-        card.className = `card-item ${isAdmin ? 'admin-active' : ''}`;
-        card.innerHTML = `
-          <div class="card-media-box">
-            <img src="${p.image}" alt="${p.title}" onerror="this.src='https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=600&q=80'" />
-          </div>
-          <div class="card-info">
-            <div class="card-badge">${p.category}</div>
-            <div class="card-title">${p.title}</div>
-            <div class="card-desc">${p.description}</div>
-            <div class="card-footer">
-              <div class="card-price">Rs ${p.price.toLocaleString()}/=</div>
-              <button class="btn-order" onclick="orderWhatsApp('${p.title}', ${p.price})">
-                <i class="fa-brands fa-whatsapp"></i> Order Now
-              </button>
-            </div>
-            <div class="edit-controls">
-              <button class="btn-card-edit" onclick="editProduct(${p.id})">Edit</button>
-              <button class="btn-card-delete" onclick="deleteProduct(${p.id})">Delete</button>
-            </div>
-          </div>
-        `;
-        grid.appendChild(card);
-      });
+    function selectCategory(cat) {
+      activeCategory = cat;
+      renderCategories();
+      renderProducts();
     }
 
-    // Render YouTube Videos
-    function renderVideos() {
-      const grid = document.getElementById('videoGrid');
-      grid.innerHTML = '';
-
-      videos.forEach(v => {
-        let embedUrl = getYouTubeEmbedUrl(v.url);
-        let watchUrl = getYouTubeWatchUrl(v.url);
-
-        const card = document.createElement('div');
-        card.className = `card-item ${isAdmin ? 'admin-active' : ''}`;
-        card.innerHTML = `
-          <div class="card-media-box">
-            <iframe src="${embedUrl}" allowfullscreen></iframe>
-          </div>
-          <div class="card-info">
-            <div class="card-badge">YouTube Video</div>
-            <div class="card-title">${v.title}</div>
-            <div class="card-desc">${v.description}</div>
-            <div class="card-footer">
-              <a href="${watchUrl}" target="_blank" class="btn-yt-link">
-                <i class="fa-brands fa-youtube"></i> Watch on YouTube
-              </a>
-            </div>
-            <div class="edit-controls">
-              <button class="btn-card-edit" onclick="editVideo(${v.id})">Edit</button>
-              <button class="btn-card-delete" onclick="deleteVideo(${v.id})">Delete</button>
-            </div>
-          </div>
-        `;
-        grid.appendChild(card);
-      });
+    function openCategoryModal() {
+      document.getElementById('newCategoryName').value = '';
+      document.getElementById('categoryModal').classList.add('active');
     }
 
-    // Render Events
-    function renderEvents() {
-      const grid = document.getElementById('eventGrid');
-      grid.innerHTML = '';
-
-      events.forEach(e => {
-        const card = document.createElement('div');
-        card.className = `card-item ${isAdmin ? 'admin-active' : ''}`;
-        card.innerHTML = `
-          <div class="card-media-box">
-            <img src="${e.url}" alt="${e.title}" onerror="this.src='Image/H2.jpg'" />
-          </div>
-          <div class="card-info">
-            <div class="card-badge">Event Exhibition</div>
-            <div class="card-title">${e.title}</div>
-            <div class="card-desc">${e.description}</div>
-            <div class="edit-controls">
-              <button class="btn-card-edit" onclick="editEvent(${e.id})">Edit</button>
-              <button class="btn-card-delete" onclick="deleteEvent(${e.id})">Delete</button>
-            </div>
-          </div>
-        `;
-        grid.appendChild(card);
-      });
+    function saveCategory(e) {
+      e.preventDefault();
+      const name = document.getElementById('newCategoryName').value.trim();
+      if (!name) return;
+      if (!categories.includes(name)) {
+        categories.push(name);
+        localStorage.setItem('ct_categories', JSON.stringify(categories));
+        renderCategories();
+      }
+      closeModal('categoryModal');
     }
 
-    // Render Social Links
-    function renderSocialLinks() {
-      const container = document.getElementById('socialLinksContainer');
-      container.innerHTML = `
-        <a href="${socialLinks.facebook}" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
-        <a href="${socialLinks.youtube}" target="_blank"><i class="fa-brands fa-youtube"></i></a>
-        <a href="${socialLinks.instagram}" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-      `;
-    }
-
+    // Products
     function filterProducts() {
       renderProducts();
     }
 
-    function orderWhatsApp(title, price) {
-      const msg = encodeURIComponent(`Hello CT Ceylon, I would like to order: ${title} (Rs ${price}/=)`);
-      window.open(`https://wa.me/94769740800?text=${msg}`, '_blank');
+    function renderProducts() {
+      const grid = document.getElementById('productGrid');
+      const query = (document.getElementById('searchInput').value || '').toLowerCase();
+
+      const filtered = products.filter(p => {
+        const matchCat = activeCategory === "All" || p.category === activeCategory;
+        const matchText = !query || p.title.toLowerCase().includes(query) || p.description.toLowerCase().includes(query);
+        return matchCat && matchText;
+      });
+
+      grid.innerHTML = filtered.map(p => `
+        <div class="card-item">
+          <div class="card-media-box">
+            <img src="${escapeAttr(p.image)}" alt="${escapeAttr(p.title)}" onerror="this.src='Image/H1.jpg'" />
+          </div>
+          <div class="card-info">
+            <span class="card-badge">${escapeHtml(p.category)}</span>
+            <h3 class="card-title">${escapeHtml(p.title)}</h3>
+            <p class="card-desc">${escapeHtml(p.description)}</p>
+            <div class="card-footer">
+              <span class="card-price">${formatPriceFromLkr(p.price)}</span>
+              <div class="btn-group-card">
+                <button class="btn-add-bag" onclick="addToBag(${p.id})" title="Add to Bag">
+                  <i class="fa-solid fa-plus"></i> Bag
+                </button>
+                <button class="btn-order" onclick="orderSingleProduct(${p.id})">
+                  <i class="fa-brands fa-whatsapp"></i> Order
+                </button>
+              </div>
+            </div>
+            <div class="edit-controls">
+              <button class="btn-card-edit" onclick="editProduct(${p.id})"><i class="fa-solid fa-pen"></i> Edit</button>
+              <button class="btn-card-delete" onclick="deleteProduct(${p.id})"><i class="fa-solid fa-trash"></i> Delete</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
     }
 
-    function checkAdminStatus() {
-      const adminBar = document.getElementById('adminBar');
-      if (isAdmin) {
-        adminBar.classList.add('active');
-      } else {
-        adminBar.classList.remove('active');
+    function addToBag(id) {
+      const prod = products.find(p => p.id === id);
+      if (!prod) return;
+      const found = bagItems.find(item => item.id === id);
+      if (found) found.qty += 1;
+      else bagItems.push({ id: prod.id, qty: 1 });
+      updateBagBadge();
+      alert(`Added "${prod.title}" to your International Order Bag.`);
+    }
+
+    function updateBagBadge() {
+      const count = bagItems.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('bagCount').textContent = count;
+    }
+
+    function openBagModal() {
+      renderBagModal();
+      document.getElementById('bagModal').classList.add('active');
+    }
+
+    function renderBagModal() {
+      const listEl = document.getElementById('bagItemsList');
+      const totalEl = document.getElementById('bagTotalText');
+      if (!bagItems.length) {
+        listEl.innerHTML = `<p style="color: var(--text-muted); text-align: center; padding: 16px 0;">Your bag is empty.</p>`;
+        totalEl.textContent = formatPriceFromLkr(0);
+        return;
       }
+
+      let totalLkr = 0;
+      listEl.innerHTML = bagItems.map(entry => {
+        const prod = products.find(p => p.id === entry.id);
+        if (!prod) return '';
+        const lineLkr = Number(prod.price) * entry.qty;
+        totalLkr += lineLkr;
+        return `
+          <div class="bag-item-row">
+            <div>
+              <strong>${escapeHtml(prod.title)}</strong> x${entry.qty}<br/>
+              <small style="color: var(--text-muted);">${formatPriceFromLkr(lineLkr)}</small>
+            </div>
+            <button type="button" class="btn-card-delete" onclick="removeBagItem(${prod.id})">Remove</button>
+          </div>
+        `;
+      }).join('');
+
+      totalEl.textContent = formatPriceFromLkr(totalLkr);
+    }
+
+    function removeBagItem(id) {
+      bagItems = bagItems.filter(x => x.id !== id);
+      updateBagBadge();
+      renderBagModal();
+    }
+
+    function buildBagMessage() {
+      const note = document.getElementById('bagShippingNote').value.trim();
+      let totalLkr = 0;
+      const lines = bagItems.map(entry => {
+        const prod = products.find(p => p.id === entry.id);
+        if (!prod) return '';
+        const lineLkr = Number(prod.price) * entry.qty;
+        totalLkr += lineLkr;
+        return `- ${prod.title} x${entry.qty} (${formatPriceFromLkr(lineLkr)})`;
+      }).filter(Boolean);
+
+      return [
+        "Hello CT Ceylon (SBDDF), I would like to place an international order:",
+        ...lines,
+        `Total (${currentCurrency}): ${formatPriceFromLkr(totalLkr)}`,
+        note ? `Shipping / Notes: ${note}` : "Shipping / Notes: Worldwide shipping inquiry"
+      ].join("\n");
+    }
+
+    function sendBagViaWhatsApp() {
+      if (!bagItems.length) return alert("Your bag is empty.");
+      const msg = encodeURIComponent(buildBagMessage());
+      window.open(`https://wa.me/94769740800?text=${msg}`, "_blank", "noopener");
+    }
+
+    function copyBagSummary() {
+      if (!bagItems.length) return alert("Your bag is empty.");
+      navigator.clipboard?.writeText(buildBagMessage()).then(() => alert("Order summary copied!"));
+    }
+
+    function orderSingleProduct(id) {
+      const prod = products.find(p => p.id === id);
+      if (!prod) return;
+      const msg = encodeURIComponent(`Hello CT Ceylon (SBDDF), I would like to order: ${prod.title} (${formatPriceFromLkr(prod.price)}). Please share international/local delivery details.`);
+      window.open(`https://wa.me/94769740800?text=${msg}`, "_blank", "noopener");
+    }
+
+    function openProductModal() {
+      document.getElementById('productModalTitle').textContent = 'Add Product';
+      document.getElementById('editProductId').value = '';
+      document.getElementById('prodTitle').value = '';
+      document.getElementById('prodPrice').value = '';
+      document.getElementById('prodDesc').value = '';
+      document.getElementById('prodImageData').value = 'Image/H1.jpg';
+      document.getElementById('imagePreviewContainer').innerHTML = `<span style="font-size:0.8rem;color:var(--text-muted);">No image selected</span>`;
+      document.getElementById('productModal').classList.add('active');
+    }
+
+    function editProduct(id) {
+      const prod = products.find(p => p.id === id);
+      if (!prod) return;
+      document.getElementById('productModalTitle').textContent = 'Edit Product';
+      document.getElementById('editProductId').value = prod.id;
+      document.getElementById('prodTitle').value = prod.title;
+      document.getElementById('prodCategory').value = prod.category;
+      document.getElementById('prodPrice').value = prod.price;
+      document.getElementById('prodDesc').value = prod.description;
+      document.getElementById('prodImageData').value = prod.image;
+      document.getElementById('imagePreviewContainer').innerHTML = `<img src="${escapeAttr(prod.image)}" alt="Preview" />`;
+      document.getElementById('productModal').classList.add('active');
+    }
+
+    function previewImageFile(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        document.getElementById('prodImageData').value = reader.result;
+        document.getElementById('imagePreviewContainer').innerHTML = `<img src="${reader.result}" alt="Preview" />`;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function saveProduct(e) {
+      e.preventDefault();
+      const editId = document.getElementById('editProductId').value;
+      const title = document.getElementById('prodTitle').value.trim();
+      const category = document.getElementById('prodCategory').value;
+      const price = Number(document.getElementById('prodPrice').value);
+      const image = document.getElementById('prodImageData').value || 'Image/H1.jpg';
+      const description = document.getElementById('prodDesc').value.trim();
+
+      if (editId) {
+        products = products.map(p => p.id === Number(editId) ? { ...p, title, category, price, image, description } : p);
+      } else {
+        products.unshift({ id: Date.now(), title, category, price, image, description });
+      }
+      localStorage.setItem('ct_products', JSON.stringify(products));
       renderProducts();
+      closeModal('productModal');
+    }
+
+    function deleteProduct(id) {
+      if (!confirm('Delete this product?')) return;
+      products = products.filter(p => p.id !== id);
+      localStorage.setItem('ct_products', JSON.stringify(products));
+      renderProducts();
+    }
+
+    // Videos
+    function renderVideos() {
+      const grid = document.getElementById('videoGrid');
+      grid.innerHTML = videos.map(v => {
+        const embed = getYouTubeEmbedUrl(v.url);
+        return `
+          <div class="card-item">
+            <div class="card-media-box">
+              ${embed ? `<iframe src="${escapeAttr(embed)}" allowfullscreen></iframe>` : ''}
+            </div>
+            <div class="card-info">
+              <h3 class="card-title">${escapeHtml(v.title)}</h3>
+              <p class="card-desc">${escapeHtml(v.description)}</p>
+              <div class="card-footer">
+                <a href="${escapeAttr(v.url)}" target="_blank" rel="noopener" class="btn-yt-link">
+                  <i class="fa-brands fa-youtube"></i> Watch on YouTube
+                </a>
+              </div>
+              <div class="edit-controls">
+                <button class="btn-card-edit" onclick="editVideo(${v.id})"><i class="fa-solid fa-pen"></i> Edit</button>
+                <button class="btn-card-delete" onclick="deleteVideo(${v.id})"><i class="fa-solid fa-trash"></i> Delete</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openVideoModal() {
+      document.getElementById('videoModalTitle').textContent = 'Add YouTube Video';
+      document.getElementById('editVideoId').value = '';
+      document.getElementById('vidTitle').value = '';
+      document.getElementById('vidYtUrl').value = '';
+      document.getElementById('vidDesc').value = '';
+      document.getElementById('videoModal').classList.add('active');
+    }
+
+    function editVideo(id) {
+      const vid = videos.find(v => v.id === id);
+      if (!vid) return;
+      document.getElementById('videoModalTitle').textContent = 'Edit YouTube Video';
+      document.getElementById('editVideoId').value = vid.id;
+      document.getElementById('vidTitle').value = vid.title;
+      document.getElementById('vidYtUrl').value = vid.url;
+      document.getElementById('vidDesc').value = vid.description;
+      document.getElementById('videoModal').classList.add('active');
+    }
+
+    function saveVideo(e) {
+      e.preventDefault();
+      const editId = document.getElementById('editVideoId').value;
+      const title = document.getElementById('vidTitle').value.trim();
+      const url = document.getElementById('vidYtUrl').value.trim();
+      const description = document.getElementById('vidDesc').value.trim();
+
+      if (editId) {
+        videos = videos.map(v => v.id === Number(editId) ? { ...v, title, url, description } : v);
+      } else {
+        videos.unshift({ id: Date.now(), title, url, description });
+      }
+      localStorage.setItem('ct_videos', JSON.stringify(videos));
       renderVideos();
+      closeModal('videoModal');
+    }
+
+    function deleteVideo(id) {
+      if (!confirm('Delete this video?')) return;
+      videos = videos.filter(v => v.id !== id);
+      localStorage.setItem('ct_videos', JSON.stringify(videos));
+      renderVideos();
+    }
+
+    // Events
+    function renderEvents() {
+      const grid = document.getElementById('eventGrid');
+      grid.innerHTML = events.map(ev => `
+        <div class="card-item">
+          <div class="card-media-box">
+            <img src="${escapeAttr(ev.url)}" alt="${escapeAttr(ev.title)}" onerror="this.src='Image/H2.jpg'" />
+          </div>
+          <div class="card-info">
+            <h3 class="card-title">${escapeHtml(ev.title)}</h3>
+            <p class="card-desc">${escapeHtml(ev.description)}</p>
+            <div class="edit-controls">
+              <button class="btn-card-edit" onclick="editEvent(${ev.id})"><i class="fa-solid fa-pen"></i> Edit</button>
+              <button class="btn-card-delete" onclick="deleteEvent(${ev.id})"><i class="fa-solid fa-trash"></i> Delete</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openEventModal() {
+      document.getElementById('eventModalTitle').textContent = 'Add Event';
+      document.getElementById('editEventId').value = '';
+      document.getElementById('eventTitle').value = '';
+      document.getElementById('eventDesc').value = '';
+      document.getElementById('eventImageData').value = 'Image/H2.jpg';
+      document.getElementById('eventImagePreview').innerHTML = `<span style="font-size:0.8rem;color:var(--text-muted);">No image selected</span>`;
+      document.getElementById('eventModal').classList.add('active');
+    }
+
+    function editEvent(id) {
+      const ev = events.find(x => x.id === id);
+      if (!ev) return;
+      document.getElementById('eventModalTitle').textContent = 'Edit Event';
+      document.getElementById('editEventId').value = ev.id;
+      document.getElementById('eventTitle').value = ev.title;
+      document.getElementById('eventDesc').value = ev.description;
+      document.getElementById('eventImageData').value = ev.url;
+      document.getElementById('eventImagePreview').innerHTML = `<img src="${escapeAttr(ev.url)}" alt="Preview" />`;
+      document.getElementById('eventModal').classList.add('active');
+    }
+
+    function previewEventImage(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        document.getElementById('eventImageData').value = reader.result;
+        document.getElementById('eventImagePreview').innerHTML = `<img src="${reader.result}" alt="Preview" />`;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function saveEvent(e) {
+      e.preventDefault();
+      const editId = document.getElementById('editEventId').value;
+      const title = document.getElementById('eventTitle').value.trim();
+      const url = document.getElementById('eventImageData').value || 'Image/H2.jpg';
+      const description = document.getElementById('eventDesc').value.trim();
+
+      if (editId) {
+        events = events.map(ev => ev.id === Number(editId) ? { ...ev, title, url, description } : ev);
+      } else {
+        events.unshift({ id: Date.now(), title, url, description });
+      }
+      localStorage.setItem('ct_events', JSON.stringify(events));
       renderEvents();
+      closeModal('eventModal');
+    }
+
+    function deleteEvent(id) {
+      if (!confirm('Delete this event?')) return;
+      events = events.filter(ev => ev.id !== id);
+      localStorage.setItem('ct_events', JSON.stringify(events));
+      renderEvents();
+    }
+
+    // Social Links
+    function renderSocialLinks() {
+      const box = document.getElementById('socialLinksContainer');
+      box.innerHTML = `
+        <a href="${escapeAttr(socialLinks.facebook || '#')}" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="${escapeAttr(socialLinks.youtube || '#')}" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="${escapeAttr(socialLinks.instagram || '#')}" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      `;
+    }
+
+    function openSocialModal() {
+      document.getElementById('socialFb').value = socialLinks.facebook || '';
+      document.getElementById('socialYt').value = socialLinks.youtube || '';
+      document.getElementById('socialIg').value = socialLinks.instagram || '';
+      document.getElementById('socialModal').classList.add('active');
+    }
+
+    function saveSocialLinks(e) {
+      e.preventDefault();
+      socialLinks = {
+        facebook: document.getElementById('socialFb').value.trim(),
+        youtube: document.getElementById('socialYt').value.trim(),
+        instagram: document.getElementById('socialIg').value.trim()
+      };
+      localStorage.setItem('ct_social', JSON.stringify(socialLinks));
+      renderSocialLinks();
+      closeModal('socialModal');
+    }
+
+    // Auth & Modals
+    function openLoginModal() {
+      if (isAdmin) return;
+      document.getElementById('loginPassword').value = '';
+      document.getElementById('loginModal').classList.add('active');
     }
 
     function handleLogin(e) {
       e.preventDefault();
-      const pwd = document.getElementById('loginPassword').value;
-      if (pwd === 'admin123' || pwd === 'admin') {
+      const pass = document.getElementById('loginPassword').value;
+      if (pass === 'admin123') {
         isAdmin = true;
         localStorage.setItem('ct_admin', 'true');
         checkAdminStatus();
         closeModal('loginModal');
-        document.getElementById('loginPassword').value = '';
       } else {
-        alert('Incorrect Password!');
+        alert('Incorrect password.');
       }
     }
 
@@ -1346,197 +1889,21 @@
       checkAdminStatus();
     }
 
-    function openLoginModal() {
-      document.getElementById('loginPassword').value = '';
-      document.getElementById('loginModal').classList.add('active');
-    }
-
-    // Product Modals
-    function openProductModal() {
-      document.getElementById('productModalTitle').innerText = 'Add Product';
-      document.getElementById('editProductId').value = '';
-      document.getElementById('prodTitle').value = '';
-      document.getElementById('prodPrice').value = '';
-      document.getElementById('prodImageFile').value = '';
-      document.getElementById('prodImageData').value = '';
-      document.getElementById('imagePreviewContainer').innerHTML = `<span style="font-size: 0.8rem; color: var(--text-muted);">No image selected</span>`;
-      document.getElementById('prodDesc').value = '';
-      document.getElementById('productModal').classList.add('active');
-    }
-
-    function editProduct(id) {
-      const p = products.find(prod => prod.id === id);
-      if(!p) return;
-      document.getElementById('productModalTitle').innerText = 'Edit Product';
-      document.getElementById('editProductId').value = p.id;
-      document.getElementById('prodTitle').value = p.title;
-      document.getElementById('prodCategory').value = p.category;
-      document.getElementById('prodPrice').value = p.price;
-      document.getElementById('prodImageData').value = p.image;
-      document.getElementById('imagePreviewContainer').innerHTML = `<img src="${p.image}" alt="Preview" />`;
-      document.getElementById('prodDesc').value = p.description;
-      document.getElementById('productModal').classList.add('active');
-    }
-
-    function saveProduct(e) {
-      e.preventDefault();
-      const id = document.getElementById('editProductId').value;
-      const title = document.getElementById('prodTitle').value;
-      const category = document.getElementById('prodCategory').value;
-      const price = parseFloat(document.getElementById('prodPrice').value);
-      const image = document.getElementById('prodImageData').value || 'Image/H1.jpg';
-      const description = document.getElementById('prodDesc').value;
-
-      if(id) {
-        const index = products.findIndex(p => p.id == id);
-        if(index !== -1) products[index] = { id: parseInt(id), title, category, price, image, description };
-      } else {
-        products.push({ id: Date.now(), title, category, price, image, description });
-      }
-
-      localStorage.setItem('ct_products', JSON.stringify(products));
-      renderProducts();
-      closeModal('productModal');
-    }
-
-    function deleteProduct(id) {
-      if(confirm('Are you sure you want to delete this product?')) {
-        products = products.filter(p => p.id !== id);
-        localStorage.setItem('ct_products', JSON.stringify(products));
-        renderProducts();
-      }
-    }
-
-    // YouTube Video Modals
-    function openVideoModal() {
-      document.getElementById('videoModalTitle').innerText = 'Add YouTube Video';
-      document.getElementById('editVideoId').value = '';
-      document.getElementById('vidTitle').value = '';
-      document.getElementById('vidYtUrl').value = '';
-      document.getElementById('vidDesc').value = '';
-      document.getElementById('videoModal').classList.add('active');
-    }
-
-    function editVideo(id) {
-      const v = videos.find(vid => vid.id === id);
-      if(!v) return;
-      document.getElementById('videoModalTitle').innerText = 'Edit YouTube Video';
-      document.getElementById('editVideoId').value = v.id;
-      document.getElementById('vidTitle').value = v.title;
-      document.getElementById('vidYtUrl').value = v.url;
-      document.getElementById('vidDesc').value = v.description;
-      document.getElementById('videoModal').classList.add('active');
-    }
-
-    function saveVideo(e) {
-      e.preventDefault();
-      const id = document.getElementById('editVideoId').value;
-      const title = document.getElementById('vidTitle').value;
-      const url = document.getElementById('vidYtUrl').value;
-      const description = document.getElementById('vidDesc').value;
-
-      if(id) {
-        const index = videos.findIndex(v => v.id == id);
-        if(index !== -1) videos[index] = { id: parseInt(id), title, url, description };
-      } else {
-        videos.push({ id: Date.now(), title, url, description });
-      }
-
-      localStorage.setItem('ct_videos', JSON.stringify(videos));
-      renderVideos();
-      closeModal('videoModal');
-    }
-
-    function deleteVideo(id) {
-      if(confirm('Are you sure you want to delete this video?')) {
-        videos = videos.filter(v => v.id !== id);
-        localStorage.setItem('ct_videos', JSON.stringify(videos));
-        renderVideos();
-      }
-    }
-
-    // Event Modals
-    function openEventModal() {
-      document.getElementById('eventModalTitle').innerText = 'Add Event';
-      document.getElementById('editEventId').value = '';
-      document.getElementById('eventTitle').value = '';
-      document.getElementById('eventImageFile').value = '';
-      document.getElementById('eventImageData').value = '';
-      document.getElementById('eventImagePreview').innerHTML = `<span style="font-size: 0.8rem; color: var(--text-muted);">No image selected</span>`;
-      document.getElementById('eventDesc').value = '';
-      document.getElementById('eventModal').classList.add('active');
-    }
-
-    function editEvent(id) {
-      const ev = events.find(e => e.id === id);
-      if(!ev) return;
-      document.getElementById('eventModalTitle').innerText = 'Edit Event';
-      document.getElementById('editEventId').value = ev.id;
-      document.getElementById('eventTitle').value = ev.title;
-      document.getElementById('eventImageData').value = ev.url;
-      document.getElementById('eventImagePreview').innerHTML = `<img src="${ev.url}" alt="Preview" />`;
-      document.getElementById('eventDesc').value = ev.description;
-      document.getElementById('eventModal').classList.add('active');
-    }
-
-    function saveEvent(e) {
-      e.preventDefault();
-      const id = document.getElementById('editEventId').value;
-      const title = document.getElementById('eventTitle').value;
-      const url = document.getElementById('eventImageData').value || 'Image/H2.jpg';
-      const description = document.getElementById('eventDesc').value;
-
-      if(id) {
-        const index = events.findIndex(ev => ev.id == id);
-        if(index !== -1) events[index] = { id: parseInt(id), title, url, description };
-      } else {
-        events.push({ id: Date.now(), title, url, description });
-      }
-
-      localStorage.setItem('ct_events', JSON.stringify(events));
-      renderEvents();
-      closeModal('eventModal');
-    }
-
-    function deleteEvent(id) {
-      if(confirm('Are you sure you want to delete this event?')) {
-        events = events.filter(e => e.id !== id);
-        localStorage.setItem('ct_events', JSON.stringify(events));
-        renderEvents();
-      }
-    }
-
-    // Social Media Modal
-    function openSocialModal() {
-      document.getElementById('socialFb').value = socialLinks.facebook;
-      document.getElementById('socialYt').value = socialLinks.youtube;
-      document.getElementById('socialIg').value = socialLinks.instagram;
-      document.getElementById('socialModal').classList.add('active');
-    }
-
-    function saveSocialLinks(e) {
-      e.preventDefault();
-      socialLinks = {
-        facebook: document.getElementById('socialFb').value,
-        youtube: document.getElementById('socialYt').value,
-        instagram: document.getElementById('socialIg').value
-      };
-      localStorage.setItem('ct_social', JSON.stringify(socialLinks));
-      renderSocialLinks();
-      closeModal('socialModal');
-    }
-
-    function openCategoryModal() {
-      const newCat = prompt("Enter new Category Name:");
-      if(newCat && !categories.includes(newCat)) {
-        categories.push(newCat);
-        localStorage.setItem('ct_categories', JSON.stringify(categories));
-        renderCategories();
-      }
+    function checkAdminStatus() {
+      document.getElementById('adminBar').classList.toggle('active', isAdmin);
+      document.body.classList.toggle('admin-active', isAdmin);
     }
 
     function closeModal(id) {
       document.getElementById(id).classList.remove('active');
+    }
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function escapeAttr(str) {
+      return escapeHtml(str).replace(/'/g, '&#39;');
     }
   </script>
 </body>
